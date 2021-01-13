@@ -6,6 +6,7 @@ Team name: Alexa
 Team members: Liu Minghao, Alexia Tok, Aaron Nguyen, Srikrishna Jayanty, Akash Kumar Pathak, Tina Ranich
 (Text can be used on social media) Description of solution:
 “The challenge we took on was by the Swedish Red Cross, to create a solution allowing the officers to be proactive in terms of crisis response. The solution we came up with consist of an application that utilized data scraping tools to pick up key words in news and social media outlets and also allow the live reporting of cases by the public and volunteers.” - Liu Minghao
+
 Link to solution: (demo) https://www.youtube.com/watch?v=Pgxf6k4QOEs
 
 **Award Category: Best Technical Solution**
@@ -15,7 +16,7 @@ Team members: Kim Säther, Dmytro Shervarly, Lena Shervarly, Eddie Sundvall,  Jo
 (Text can be used on social media) Description of solution:
 “We've created a base for an automated system for social media monitoring and reports managing. Server sides collects interesting mentions in the media, sends them to volunteers, who are able to check information and report incidents. All reports are gathered in the admin center, where next steps could be organized.”
 
-Link to solution: (github) https://github.com/eddiemon/rc-action-backend
+Link to solution: https://github.com/eddiemon/rc-action-backend
 https://github.com/jsnider/RedCrossAction
 
 **Award Category: Changemaker**
